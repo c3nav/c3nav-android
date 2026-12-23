@@ -39,7 +39,7 @@
                 <category android:name="android.intent.category.BROWSABLE" />
                 <data android:scheme="http" />
                 <data android:scheme="https" />
-                <data android:host="39c3.c3nav.de"/>
+                <data android:host="40c3.c3nav.de"/>
                 <data android:pathPrefix="/"/>
             </intent-filter>
             <intent-filter>

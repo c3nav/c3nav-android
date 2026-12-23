@@ -17,7 +17,7 @@ android {
         targetSdk = 35
         versionCode = generateVersionCode()
         versionName = generateVersionName()
-        buildConfigField("String", "WEB_URL", "\"https://39c3.c3nav.de\"")
+        buildConfigField("String", "WEB_URL", "\"https://40c3.c3nav.de\"")
     }
     signingConfigs {
         create("release") {
