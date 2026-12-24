@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="colorPrimary">#141414</color>
-    <color name="colorPrimaryDark">#141414</color>
-    <color name="colorAccent">#9673ff</color>
-    <color name="splashScreenBackground">#141414</color>
+    <color name="colorPrimary">#031202</color>
+    <color name="colorPrimaryDark">#031202</color>
+    <color name="colorAccent">#EB5D9D</color>
+    <color name="splashScreenBackground">#031202</color>
     <color name="colorWarning">#ff3719</color>
+    <color name="white">#DFEED5</color>
 </resources>

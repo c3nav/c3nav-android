@@ -57,7 +57,7 @@
                             android:layout_height="?attr/actionBarSize"
                             android:layout_gravity="center"
                             android:adjustViewBounds="true"
-                            app:srcCompat="@drawable/logo_39c3" />
+                            app:srcCompat="@drawable/logo_40c3" />
                     </LinearLayout>
 
                 </FrameLayout>

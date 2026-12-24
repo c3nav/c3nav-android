@@ -4,7 +4,7 @@
     android:id="@+id/logoScreen"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@android:color/black"
+    android:background="@color/splashScreenBackground"
     android:gravity="center_vertical|center_horizontal"
     android:orientation="vertical"
     android:paddingLeft="50dp"
@@ -20,7 +20,7 @@
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:adjustViewBounds="true"
-        app:srcCompat="@drawable/logo_39c3" />
+        app:srcCompat="@drawable/logo_40c3" />
 
     <TextView
         android:id="@+id/logoScreenMessage"
@@ -36,8 +36,8 @@
         android:autofillHints=".AUTOFILL_HINT_USERNAME"
         android:ems="10"
         android:hint="@string/auth_user"
-        android:inputType="textNoSuggestions"
         android:imeOptions="actionNext"
+        android:inputType="textNoSuggestions"
         android:visibility="gone" />
 
     <EditText
@@ -47,8 +47,8 @@
         android:autofillHints=".AUTOFILL_HINT_PASSWORD"
         android:ems="10"
         android:hint="@string/auth_pw"
-        android:inputType="textPassword"
         android:imeOptions="actionSend"
+        android:inputType="textPassword"
         android:visibility="gone" />
 
     <TextView
@@ -62,6 +62,7 @@
         android:id="@+id/authLoginButton"
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
+        android:background="@color/colorAccent"
         android:text="@string/auth_login"
         android:visibility="gone" />
 </LinearLayout>
