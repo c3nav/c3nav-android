@@ -1256,6 +1256,10 @@ public class MainActivity extends AppCompatActivity
         }
     }
 
+    private long elapsedRealtimeToWallTime(long elapsedRealtime) {
+        return System.currentTimeMillis() - (SystemClock.elapsedRealtime() - elapsedRealtime);
+    }
+
     public void processWifiScanResults(List<ScanResult> results) {
         Map<String, ScanResult> resultMap = new HashMap<>();
         for (ScanResult scanRes : results) {
@@ -1487,6 +1491,7 @@ public class MainActivity extends AppCompatActivity
                 }
             }
         }
+        jo.put("scan_timestamp", elapsedRealtimeToWallTime(scan.timestamp / 1000));
         jo.put("last", SystemClock.elapsedRealtime() - scan.timestamp / 1000);
         return jo;
     }
@@ -1508,6 +1513,7 @@ public class MainActivity extends AppCompatActivity
         rtt.put("ranging_timestamp_millis", rttResult.getRangingTimestampMillis());
         rtt.put("measurement_bandwidth", rttResult.getMeasurementBandwidth());
         jo.put("rtt", rtt);
+        jo.put("ranging_timestamp", elapsedRealtimeToWallTime(rttResult.getRangingTimestampMillis()));
         jo.put("last", SystemClock.elapsedRealtime() - rttResult.getRangingTimestampMillis());
         return jo;
     }
