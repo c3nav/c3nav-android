@@ -3,8 +3,8 @@ plugins {
 }
 
 val versionMajor = 4
-val versionMinor = 7
-val versionPatch = 2
+val versionMinor = 8
+val versionPatch = 0
 val minimumSdkVersion = 18
 
 android {
