@@ -29,6 +29,7 @@ import android.os.PowerManager;
 import android.os.SystemClock;
 import android.preference.PreferenceManager;
 
+import androidx.activity.OnBackPressedCallback;
 import androidx.annotation.NonNull;
 import androidx.annotation.RequiresApi;
 
@@ -364,6 +365,8 @@ public class MainActivity extends AppCompatActivity
 
         webView = findViewById(R.id.webView);
         swipeLayout = findViewById(R.id.swipe_container);
+
+        getOnBackPressedDispatcher().addCallback(this, backCallback);
 
         wifiManager = (WifiManager) getApplicationContext().getSystemService(Context.WIFI_SERVICE);
         wifiReceiver = new WifiReceiver();
@@ -1543,14 +1546,16 @@ public class MainActivity extends AppCompatActivity
         }
     }
 
-    @Override
-    public void onBackPressed() {
-        if (webView.canGoBack()) {
-            webView.goBack();
-        } else {
-            finish();
+    private final OnBackPressedCallback backCallback = new OnBackPressedCallback(true) {
+        @Override
+        public void handleOnBackPressed() {
+            if (webView.canGoBack()) {
+                webView.goBack();
+            } else {
+                finish();
+            }
         }
-    }
+    };
 
     @Override
     public void onAttachedToWindow() {

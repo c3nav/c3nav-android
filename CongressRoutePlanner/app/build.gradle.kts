@@ -4,17 +4,17 @@ plugins {
 
 val versionMajor = 4
 val versionMinor = 8
-val versionPatch = 0
-val minimumSdkVersion = 18
+val versionPatch = 1
+val minimumSdkVersion = 21
 
 android {
     namespace = "de.c3nav.droid"
-    compileSdk = 35
+    compileSdk = 36
 
     defaultConfig {
         applicationId = "de.c3nav.droid"
         minSdk = minimumSdkVersion
-        targetSdk = 35
+        targetSdk = 36
         versionCode = generateVersionCode()
         versionName = generateVersionName()
         buildConfigField("String", "WEB_URL", "\"https://40c3.c3nav.de\"")
@@ -57,7 +57,7 @@ fun generateVersionName(): String {
 }
 
 dependencies {
-    implementation("androidx.appcompat:appcompat:1.1.0")
+    implementation("androidx.appcompat:appcompat:1.7.1")
     implementation("com.google.android.material:material:1.0.0")
     implementation("androidx.legacy:legacy-support-v4:1.0.0")
     implementation("androidx.preference:preference:1.1.0")
